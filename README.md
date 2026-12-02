@@ -2,7 +2,7 @@
 
 # ISM2411 Capstone — Small-Business Loan Portfolio
 
-**Name:** Your Name
+**Name:** Charlie Godel
 
 **Course:** ISM2411 — Python for Business
 
