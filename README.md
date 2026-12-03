@@ -1,56 +1,63 @@
-# ism2411-capstone
+Small Business Loan Portfolio Analysis
 
-# ISM2411 Capstone — Small-Business Loan Portfolio
+Project Overview
 
-**Name:** Charlie Godel
+This project analyzes a fictional dataset of small-business loans from a Florida community bank. The goal is to examine loan amounts, profits, credit scores, loan statuses, and industries using Python.
 
-**Course:** ISM2411 — Python for Business
+Business Questions
 
-**Semester:** Fall 2026
+Is loan amount related to profit?
 
-## Video Presentation
+Does credit score relate to loan profit?
 
-[Insert your public YouTube video link here]
+How does profit differ by loan status?
 
-## About This Project
+How do average loan amounts differ across industries?
 
-This project analyzes a fictional small-business loan portfolio from a Florida community bank. The dataset contains information about business loans, including loan amounts, interest rates, credit scores, industries, regions, loan statuses, and profits.
+Files Included
 
-The purpose of this project is to clean the dataset, explore the information using Python, and answer business questions about the loan portfolio.
+capstone_finance.py — Python script used to clean and analyze the data.
 
-## Project Structure
+data/capstone_finance.csv — Original dataset.
 
-- `capstone_finance.py` — Python code used to load, clean, and analyze the dataset.
-- `data/` — Original and cleaned datasets.
-- `charts/` — Charts created during the analysis.
-- `report.pdf` — Final written report.
+data/cleaned_finance.csv — Cleaned dataset.
 
-## Required Packages
+charts/ — Folder containing the five project charts.
 
-- pandas
-- matplotlib
-- seaborn
+How to Run the Project
 
-## How to Run
+Install Python 3.
 
-1. Download or clone this repository.
-2. Make sure the dataset is inside the `data` folder.
-3. Install the required packages using:
+Install the required libraries:
+python3 -m pip install pandas matplotlib seaborn
 
-   `pip install -r requirements.txt`
+Open Terminal in the project folder.
 
-4. Run the Python script using:
+Run:
+python3 capstone_finance.py
 
-   `python3 capstone_finance.py`
+Data Cleaning
 
-## Business Questions
+The script removes duplicate rows, corrects inconsistent industry names, converts currency columns into numeric values, and converts application dates into date format. Invalid or missing values are handled during the analysis.
 
-Add your 3–5 instructor-approved business questions here.
+Visualizations
 
-## Findings
+The project includes five charts:
 
-Add your numerical findings and explain what they mean after completing your analysis.
+Loan amount vs. profit
 
-## AI Disclosure
+Average profit by loan amount group
 
-AI was used for assistance with Python syntax, code structure, and debugging. The business question
+Credit score vs. profit
+
+Average profit by loan status
+
+Average loan amount by industry
+
+AI Use Disclosure
+
+AI assistance was used for Python syntax guidance, debugging, and technical explanations. The project analysis and interpretation should reflect the student's own work.
+
+Video Presentation
+
+Video presentation link: Add your public YouTube link here.
