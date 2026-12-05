@@ -56,7 +56,7 @@ Average loan amount by industry
 
 AI Use Disclosure
 
-AI assistance was used for Python syntax guidance, debugging, and technical explanations. The project analysis and interpretation should reflect the student's own work.
+AI assistance was used for guidance with my python coding as well as help debugging the small business loans so I can get the dataset I needed.
 
 Video Presentation
 
