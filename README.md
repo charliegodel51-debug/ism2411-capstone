@@ -47,4 +47,4 @@ AI assistance was used for guidance with my python coding as well as help debugg
 
 Video Presentation
 
-Video presentation link: Add your public YouTube link here.
+Video presentation link: [Add your public YouTube link here.](https://youtu.be/bTlNbuLeApQ)
