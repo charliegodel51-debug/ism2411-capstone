@@ -40,19 +40,6 @@ Data Cleaning
 
 The script removes duplicate rows, corrects inconsistent industry names, converts currency columns into numeric values, and converts application dates into date format. Invalid or missing values are handled during the analysis.
 
-Visualizations
-
-The project includes five charts:
-
-Loan amount vs. profit
-
-Average profit by loan amount group
-
-Credit score vs. profit
-
-Average profit by loan status
-
-Average loan amount by industry
 
 AI Use Disclosure
 
